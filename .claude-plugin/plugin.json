@@ -1,0 +1,21 @@
+{
+  "name": "pincast",
+  "description": "Build collectible cards, stamps or badges into an app where people find real places, with the Pincast API",
+  "author": {
+    "name": "Pincast",
+    "url": "https://pincast.fm"
+  },
+  "homepage": "https://docs.pincast.fm",
+  "repository": "https://github.com/pincastFM/skills",
+  "license": "MIT",
+  "keywords": [
+    "pincast",
+    "placecard",
+    "collectible cards",
+    "scavenger hunt",
+    "walking tour",
+    "stamps",
+    "badges"
+  ],
+  "version": "0.1.0"
+}

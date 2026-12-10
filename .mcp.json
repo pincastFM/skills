@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pincast": {
+      "type": "http",
+      "url": "https://mcp.pincast.fm/mcp"
+    }
+  }
+}
