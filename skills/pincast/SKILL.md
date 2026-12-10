@@ -84,3 +84,4 @@ Every error has one body. Branch on `data.code`, never on `message`. `data.field
 - Every call that takes a key is safe to send again. On the three writes, send an `Idempotency-Key`: a UUID made once per request and sent unchanged with each retry. The replayed answer comes with `Idempotent-Replayed: true`, and the same key with a different request answers 422 `idempotency_key_reused`.
 - Send `at` with every collect. Without it, each resend is a new time and counts as another collect.
 - Each key takes 600 calls a minute, counted over the last 60 seconds, and the key from `POST /test-apps` takes 60. On 429 `rate_limited`, 429 `quota_exceeded` or 503 `signin_check_unavailable`, wait the seconds in `Retry-After`, then send the same call once. A 500 is safe to send again later.
+<!-- sync test -->
