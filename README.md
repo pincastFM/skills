@@ -21,15 +21,9 @@ The plugin holds the same skill and connects the Pincast MCP server at `https://
 
 ## As a Grok Build plugin
 
-In Grok Build you can add it as a plugin instead. The plugin holds the same skill and connects the Pincast MCP server at `https://mcp.pincast.fm/mcp`. Clone this repository into your local plugins folder:
+In Grok Build you can add it as a plugin instead. The plugin holds the same skill and connects the Pincast MCP server at `https://mcp.pincast.fm/mcp`. Clone this repository into `~/.cursor/plugins/local/pincast`, run **Developer: Reload Window**, and open **Customize**, where the `pincast` skill and the `pincast` MCP server now appear. On an Enterprise plan, local plugins are off by default.
 
-```sh
-git clone https://github.com/pincastFM/skills ~/.cursor/plugins/local/pincast
-```
-
-Then run **Developer: Reload Window** and open **Customize**, where the `pincast` skill and the `pincast` MCP server now appear. On an Enterprise plan, local plugins are off by default.
-
-To update it, run `git -C ~/.cursor/plugins/local/pincast pull`, then run **Developer: Reload Window** again.
+To update it, pull the latest commit in that folder and reload the window again.
 
 ## What your agent does with it
 
