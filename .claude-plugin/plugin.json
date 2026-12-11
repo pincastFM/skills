@@ -7,8 +7,11 @@
     "url": "https://pincast.fm"
   },
   "homepage": "https://docs.pincast.fm",
+  "documentationUrl": "https://docs.pincast.fm",
   "repository": "https://github.com/pincastFM/skills",
   "privacyPolicyUrl": "https://pincast.fm/privacy",
+  "termsOfServiceUrl": "https://pincast.fm/developers/terms",
+  "supportUrl": "mailto:support@pincast.fm",
   "license": "MIT",
   "keywords": [
     "pincast",
@@ -19,5 +22,14 @@
     "stamps",
     "badges"
   ],
-  "version": "0.1.1"
+  "version": "0.2.0",
+  "userConfig": {
+    "pincast_key": {
+      "title": "Pincast test key",
+      "description": "Optional. A Pincast test key (pck_test-...) for the MCP server's key tools. Leave it empty to use the pincast command, which reads the key from your project's .env.",
+      "type": "string",
+      "sensitive": true,
+      "required": false
+    }
+  }
 }
