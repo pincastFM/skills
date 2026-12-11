@@ -6,7 +6,7 @@ Your coding agent can build a scavenger hunt, a walking tour, a park trail or a 
 npx skills add pincastFM/skills
 ```
 
-The `skills` command installs it for the coding agent you use, such as Claude Code, Codex or Cursor. You need no Pincast account: your agent makes a test app without one.
+The `skills` command installs it for the coding agent you use, such as Claude Code, Codex or Grok Build (formerly Cursor). You need no Pincast account: your agent makes a test app without one.
 
 ## As a Claude Code plugin
 
@@ -18,6 +18,18 @@ In Claude Code you can add it as a plugin instead:
 ```
 
 The plugin holds the same skill and connects the Pincast MCP server at `https://mcp.pincast.fm/mcp`. With it, your agent searches the Pincast docs, looks up an error code, makes a test app, and sends and reads its card sets and collects. The server takes test keys only.
+
+## As a Grok Build plugin
+
+In Grok Build you can add it as a plugin instead. The plugin holds the same skill and connects the Pincast MCP server at `https://mcp.pincast.fm/mcp`. Clone this repository into your local plugins folder:
+
+```sh
+git clone https://github.com/pincastFM/skills ~/.cursor/plugins/local/pincast
+```
+
+Then run **Developer: Reload Window** and open **Customize**, where the `pincast` skill and the `pincast` MCP server now appear. On an Enterprise plan, local plugins are off by default.
+
+To update it, run `git -C ~/.cursor/plugins/local/pincast pull`, then run **Developer: Reload Window** again.
 
 ## What your agent does with it
 
