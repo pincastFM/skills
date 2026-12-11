@@ -28,6 +28,18 @@ The plugin holds the same skill and connects the Pincast MCP server at `https://
 
 Guides: [the MCP server](https://docs.pincast.fm/guides/mcp-server), [the pincast command](https://docs.pincast.fm/guides/pincast-command), [the typed package](https://docs.pincast.fm/guides/typed-package).
 
+## Where your data goes
+
+The skill and the plugin send data to these addresses and no others:
+
+- `https://mcp.pincast.fm/mcp`, the Pincast MCP server and the connector the plugin declares. Your agent sends it docs searches and, with a test key, its test app's card sets and collects. It takes test keys only.
+- `https://api.pincast.fm`, the Pincast API. Your app's server and the `pincast` command (`npx @pincast/cli`) send it your key, your card sets and your collects. Your server also sends the id.pincast.fm ID token of each person who signs in.
+- `https://docs.pincast.fm`, the docs your agent searches and reads.
+- `https://id.pincast.fm`, where the people using your app sign in, if your app offers sign-in.
+- The npm registry, where your agent downloads `@pincast/cli`, `@pincast/api`, `@pincast/placecard-kit` and `create-pincast`.
+
+`npx @pincast/cli init` saves the test key and the claim link in your app's `.env` as `PINCAST_KEY` and `PINCAST_CLAIM_URL`, and never prints the key, so the key stays out of your agent's conversation.
+
 ## Try it
 
 Once you install the skill, give your agent a task such as:
