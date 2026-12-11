@@ -1,5 +1,6 @@
 {
   "name": "pincast",
+  "displayName": "Pincast",
   "description": "Build collectible cards, stamps or badges into an app where people find real places, with the Pincast API",
   "author": {
     "name": "Pincast",
@@ -7,6 +8,7 @@
   },
   "homepage": "https://docs.pincast.fm",
   "repository": "https://github.com/pincastFM/skills",
+  "privacyPolicyUrl": "https://pincast.fm/privacy",
   "license": "MIT",
   "keywords": [
     "pincast",
@@ -17,5 +19,5 @@
     "stamps",
     "badges"
   ],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
